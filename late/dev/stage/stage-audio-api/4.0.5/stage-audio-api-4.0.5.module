@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "late.dev.stage",
+    "module": "stage-audio-api",
+    "version": "4.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "stage-audio-api-4.0.5.jar",
+          "url": "stage-audio-api-4.0.5.jar",
+          "size": 28027,
+          "sha512": "a7fe50c355ec955b1ecf38278c9bc82103162e7551a7c53e11c6943aa2d5089e8cfa146b4255e9c5ce07a8de771ac8ef63853e5696fbdf7de63e6d71ac8d508c",
+          "sha256": "76ac86e3f81cb8fe78bfef6ed7dcd52df6b8b8667fb5c4bf6154bdb4331dd7a4",
+          "sha1": "421ddca890f4089264095fd6725f3e0335fd6033",
+          "md5": "6c3a2f390f82d65537f8b7f2e903db35"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "stage-audio-api-4.0.5.jar",
+          "url": "stage-audio-api-4.0.5.jar",
+          "size": 28027,
+          "sha512": "a7fe50c355ec955b1ecf38278c9bc82103162e7551a7c53e11c6943aa2d5089e8cfa146b4255e9c5ce07a8de771ac8ef63853e5696fbdf7de63e6d71ac8d508c",
+          "sha256": "76ac86e3f81cb8fe78bfef6ed7dcd52df6b8b8667fb5c4bf6154bdb4331dd7a4",
+          "sha1": "421ddca890f4089264095fd6725f3e0335fd6033",
+          "md5": "6c3a2f390f82d65537f8b7f2e903db35"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "stage-audio-api-4.0.5-sources.jar",
+          "url": "stage-audio-api-4.0.5-sources.jar",
+          "size": 13426,
+          "sha512": "b8dec64b8bf713c91b1bfcdbadc7334ef1753e1c95eff2031b1ebf26e7470259ffcd83e0f8ceb0986c5ba68b7c92e7087d70642367b2fd85afc0a99ac45fd5d4",
+          "sha256": "4ebf78274a1f5f7e39fae8ade88b56d0ceea04c917eb5feff5daab168855bd41",
+          "sha1": "ba13f58c5edb29e96404b28e35d26fde03dd2676",
+          "md5": "b2164d9b30c3e73577c1d15bea2b5501"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "stage-audio-api-4.0.5-javadoc.jar",
+          "url": "stage-audio-api-4.0.5-javadoc.jar",
+          "size": 4196456,
+          "sha512": "4ecc43262f5c78e2141812e737f437d6fb95aeb129f20b73c2644dd7f37856bbf454f5cbc10cdb936fda71e6043bd6bb99131e24ffb01d3fa9bb1c92970175fa",
+          "sha256": "2b32e593f6a08e0ed7625beb5b2cc7761bbb078de4e28a9d86d27bcaff0637aa",
+          "sha1": "0d2cd6907a08a5e8601a08e783faef70caa48897",
+          "md5": "3a3930ee4aeaea69e83a9e5d93dc5c5f"
+        }
+      ]
+    }
+  ]
+}
