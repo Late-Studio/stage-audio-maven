@@ -4,7 +4,7 @@ Repositorio Maven dedicado para las librerías embebibles de **Music Stage Of Eq
 
 ## Librerías publicadas
 
-- `late.dev.stage:stage-audio-api:4.0.5`
+- `late.dev.stage:stage-audio-api:4.0.6`
 
 ## Uso en Gradle (mod externo de Fabric)
 
@@ -16,8 +16,8 @@ repositories {
 }
 
 dependencies {
-    implementation 'late.dev.stage:stage-audio-api:4.0.5'
-    include 'late.dev.stage:stage-audio-api:4.0.5'
+    implementation 'late.dev.stage:stage-audio-api:4.0.6'
+    include 'late.dev.stage:stage-audio-api:4.0.6'
 }
 ```
 
